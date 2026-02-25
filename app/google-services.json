@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16265394299",
+    "project_id": "movie-app-kotlin-d9ff8",
+    "storage_bucket": "movie-app-kotlin-d9ff8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16265394299:android:9a36051ec37cc187ff8ade",
+        "android_client_info": {
+          "package_name": "com.hb.watchlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACRg1yuk_gatj_RhwcAkfK3g638q8a4t8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
